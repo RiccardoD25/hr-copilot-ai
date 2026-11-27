@@ -1,0 +1,15 @@
+Company: Horizon Technologies (Fictional)
+Policy: Employee Benefits
+Policy ID: HR-002
+
+Full-time employees are eligible for medical, dental,
+and vision insurance after 30 days of employment.
+
+The company offers a 401(k) retirement plan with an
+employer match of up to 5% of employee contributions.
+
+Employees receive up to $5,250 annually in tuition
+reimbursement for approved educational programs.
+
+The company provides 12 weeks of paid parental leave
+to eligible employees.
